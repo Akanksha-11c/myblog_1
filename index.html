@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akanksha's Blog 🤍</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav><h2>Akanksha's Blog🤍</h2></nav>
+
+<header>
+<h1>Web Development Blog 💻</h1>
+<p>Clean • Modern • Creative Learning</p>
+</header>
+
+<div class="stats">
+<div class="stat">💟 My Blogs</div>
+<div class="stat">💻 HTML • CSS • JS</div>
+<div class="stat">🚀 Learning Journey</div>
+</div>
+
+<div class="search-box">
+<input type="text" id="searchBox" placeholder="Search blog..." onkeyup="searchBlog()">
+</div>
+
+<div class="blogs" id="blogList">
+
+
+<div class="card">
+<h2>My Coding Journey 🚀</h2>
+<button onclick="showBlog('b1')">Read More</button>
+</div>
+
+<div class="card">
+<h2>HTML Guide 💻</h2>
+<button onclick="showBlog('b2')">Read More</button>
+</div>
+
+<div class="card">
+<h2>CSS Design 🎨</h2>
+<button onclick="showBlog('b3')">Read More</button>
+</div>
+
+<div class="card">
+<h2>JavaScript Basics ⚡</h2>
+<button onclick="showBlog('b4')">Read More</button>
+</div>
+
+<div class="card">
+<h2>Responsive Design 📱</h2>
+<button onclick="showBlog('b5')">Read More</button>
+</div>
+
+
+</div>
+<div id="b1" class="fullBlog">
+<h1>My Coding Journey 🚀</h1>
+
+<h2>Introduction</h2>
+<p>I started my coding journey as a complete beginner. Initially everything looked confusing, but with daily practice I started understanding concepts step by step.</p>
+
+<h2>Learning Phase</h2>
+<p>I began with HTML and CSS. Creating simple web pages gave me confidence. Then I moved to JavaScript which helped me understand logic and interactivity.</p>
+
+<h2>Challenges</h2>
+<ul>
+<li>Understanding JavaScript logic</li>
+<li>Debugging errors</li>
+<li>Staying consistent</li>
+</ul>
+
+<h2>Growth</h2>
+<p>Building projects like portfolio and blogs helped me improve faster than just watching tutorials.</p>
+
+<h2>Conclusion</h2>
+<p>This journey taught me that consistency is the key. I’m still learning and growing 🚀</p>
+
+<button onclick="goBack()">⬅ Back</button>
+</div>
+<div id="b2" class="fullBlog">
+<h1>HTML Guide 💻</h1>
+
+<h2>Introduction</h2>
+<p>HTML (HyperText Markup Language) is the foundation of every website. It is used to structure content on the web such as text, images, links, and forms.</p>
+
+<h2>Basic Structure</h2>
+<p>Every HTML document follows a basic structure:</p>
+<ul>
+<li>&lt;!DOCTYPE html&gt;</li>
+<li>&lt;html&gt;</li>
+<li>&lt;head&gt;</li>
+<li>&lt;body&gt;</li>
+</ul>
+
+<h2>Important Tags</h2>
+<ul>
+<li><b>Headings:</b> &lt;h1&gt; to &lt;h6&gt;</li>
+<li><b>Paragraph:</b> &lt;p&gt;</li>
+<li><b>Links:</b> &lt;a&gt;</li>
+<li><b>Images:</b> &lt;img&gt;</li>
+<li><b>Lists:</b> &lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;</li>
+</ul>
+
+<h2>Forms & Inputs</h2>
+<p>HTML forms allow users to input data. It includes elements like input fields, buttons, checkboxes, and radio buttons.</p>
+
+<h2>Semantic HTML</h2>
+<p>Semantic tags improve readability and SEO. Examples include:</p>
+<ul>
+<li>&lt;header&gt;</li>
+<li>&lt;section&gt;</li>
+<li>&lt;article&gt;</li>
+<li>&lt;footer&gt;</li>
+</ul>
+
+<h2>Why HTML is Important?</h2>
+<ul>
+<li>Base of all websites</li>
+<li>Easy to learn</li>
+<li>Required for frontend development</li>
+</ul>
+
+<h2>Conclusion</h2>
+<p>HTML is the first step in web development. Once you understand HTML, learning CSS and JavaScript becomes easier.</p>
+
+<button onclick="goBack()">⬅ Back</button>
+</div>
+<div id="b3" class="fullBlog">
+<h1>CSS Design 🎨</h1>
+
+<h2>Introduction</h2>
+<p>CSS (Cascading Style Sheets) is used to design and style websites. It controls colors, layout, spacing, fonts, and overall visual appearance of a webpage.</p>
+
+<h2>Color & Typography</h2>
+<p>Choosing the right color combination and fonts is very important. Good color contrast improves readability, while clean fonts make your UI look modern and professional.</p>
+
+<h2>Layout Techniques</h2>
+<ul>
+<li><b>Flexbox:</b> Used for aligning items in rows or columns</li>
+<li><b>Grid:</b> Used for creating complex layouts</li>
+<li><b>Spacing:</b> Margin & padding improve structure</li>
+</ul>
+
+<h2>Animations & Effects</h2>
+<p>CSS allows smooth animations using transitions and keyframes. Hover effects and animations make the website interactive and engaging.</p>
+
+<h2>Best Practices</h2>
+<ul>
+<li>Keep design clean and simple</li>
+<li>Use consistent colors</li>
+<li>Avoid too many animations</li>
+</ul>
+
+<h2>Conclusion</h2>
+<p>CSS plays a major role in frontend development. A well-designed UI creates a better user experience and makes your website stand out.</p>
+
+<button onclick="goBack()">⬅ Back</button>
+</div>
+<div id="b4" class="fullBlog">
+<h1>JavaScript Basics ⚡</h1>
+
+<h2>What is JavaScript?</h2>
+<p>JavaScript is a programming language used to make websites interactive. It works with HTML and CSS to create dynamic web applications.</p>
+
+<h2>Core Concepts</h2>
+<ul>
+<li>Variables (store data)</li>
+<li>Functions (perform tasks)</li>
+<li>Events (user actions like click)</li>
+</ul>
+
+<h2>DOM Manipulation</h2>
+<p>JavaScript can change HTML and CSS using the DOM (Document Object Model). For example, it can update text, change colors, or show/hide elements.</p>
+
+<h2>Common Uses</h2>
+<ul>
+<li>Form validation</li>
+<li>Button click actions</li>
+<li>Dynamic content loading</li>
+<li>Search filtering</li>
+</ul>
+
+<h2>Why Learn JavaScript?</h2>
+<p>It is essential for modern web development. Almost every website uses JavaScript for interactivity.</p>
+
+<h2>Conclusion</h2>
+<p>Mastering JavaScript helps you build powerful and interactive websites.</p>
+
+<button onclick="goBack()">⬅ Back</button>
+</div>
+<div id="b5" class="fullBlog">
+<h1>Responsive Design 📱</h1>
+
+<h2>Introduction</h2>
+<p>Responsive design ensures that a website works properly on all devices such as mobile, tablet, and desktop.</p>
+
+<h2>Why Responsive Design?</h2>
+<ul>
+<li>Most users browse on mobile devices</li>
+<li>Improves user experience</li>
+<li>Better SEO ranking</li>
+</ul>
+
+<h2>Techniques</h2>
+<ul>
+<li><b>Media Queries:</b> Apply styles based on screen size</li>
+<li><b>Flexible Layouts:</b> Use percentages instead of fixed sizes</li>
+<li><b>Responsive Images:</b> Images adjust automatically</li>
+</ul>
+
+<h2>Tools Used</h2>
+<p>Flexbox and CSS Grid help in creating responsive layouts easily.</p>
+
+<h2>Best Practices</h2>
+<ul>
+<li>Design mobile-first</li>
+<li>Test on different devices</li>
+<li>Keep UI simple and clean</li>
+</ul>
+
+<h2>Conclusion</h2>
+<p>Responsive design is very important in modern web development. It ensures your website looks good on every screen.</p>
+
+<button onclick="goBack()">⬅ Back</button>
+</div>
+
+<footer><p>© 2026 Akanksha 🤍</p></footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
